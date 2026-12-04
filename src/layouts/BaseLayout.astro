@@ -47,6 +47,15 @@ const canonical = new URL(Astro.url.pathname, Astro.site).href;
       telephone: PHONE_TEL,
       url: 'https://foundationrepairadvocate.com',
     })} />
+
+    <!-- Google Analytics 4 -- FRA's own property, not TLS/SandiaGEO/MFRC's. -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-QHRZ6RVR9D"></script>
+    <script is:inline>
+      window.dataLayer = window.dataLayer || [];
+      function gtag() { dataLayer.push(arguments); }
+      gtag('js', new Date());
+      gtag('config', 'G-QHRZ6RVR9D');
+    </script>
   </head>
   <body>
     <SiteHeader />
